@@ -25,3 +25,7 @@ English, Portuguese (Brazil and Portugal), French, German, Italian, and Spanish.
 ## Author
 
 [AMIX4ALL](https://github.com/amix4all)
+
+## License
+
+MIT

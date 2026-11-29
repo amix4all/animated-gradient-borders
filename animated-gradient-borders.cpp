@@ -15,6 +15,7 @@
 // @description:it-IT Aggiunge bordi animati con sfumatura arcobaleno alle finestre delle applicazioni, anche a schermo intero.
 // @description:es-ES Añade bordes animados con degradado arcoíris a las ventanas de las aplicaciones, incluidas las de pantalla completa.
 // @version         1.9
+// @license         MIT
 // @author          amix4all
 // @github          https://github.com/amix4all
 // @homepage        https://www.instagram.com/bitsyflicks/
