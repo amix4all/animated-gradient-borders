@@ -2,6 +2,8 @@
 
 A Windhawk mod that draws rounded animated borders around eligible application windows, with configurable colors and line styles.
 
+![Demo](./animated-gradient-borders/demo_border.gif)
+
 ## Features
 
 - Rainbow, custom three-color gradient, or solid colors
@@ -9,13 +11,17 @@ A Windhawk mod that draws rounded animated borders around eligible application w
 - Adjustable border width, offset, corner radius, glow, and gradient duration
 - Centered, inside, or outside stroke alignment
 - Solid, dashed, dotted, double, offset, or variable-width lines
+- Six ready-made color presets: Sunset, Ocean, Aurora, Neon, Fire, and Candy
+- Pulsing glow, adjustable border opacity, and a smooth fade-in effect
+- Reversible animation direction, with an option to freeze inactive borders and save GPU usage
+- Per-program exclusion list (for example `notepad.exe`)
 - Supports borderless fullscreen windows; exclusive fullscreen modes may bypass desktop overlays
 
 ## Installation
 
 1. Install [Windhawk](https://windhawk.net/).
 2. Open the Windhawk mod editor.
-3. Install the contents of [`animated-gradient-borders.cpp`](./animated-gradient-borders.cpp).
+3. Install the contents of [`animated-gradient-borders.cpp`](./animated-gradient-borders/animated-gradient-borders.cpp).
 4. Enable the mod and adjust its settings.
 
 ## Languages
