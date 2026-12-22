@@ -18,6 +18,7 @@ A Windhawk mod that draws rounded animated borders around eligible application w
 - Borders stay inside the screen when a window touches its edge, and the active border can be kept still for a calmer look
 - Optional rounded (or square) window corners on Windows 11, so no extra mod is needed to round them
 - The auto-hide taskbar appears normally under maximized and almost-maximized windows
+- Optional border on maximized windows, drawn just inside so the screen and taskbar never cut it off
 - Supports borderless fullscreen windows; exclusive fullscreen modes may bypass desktop overlays
 
 ## Installation
