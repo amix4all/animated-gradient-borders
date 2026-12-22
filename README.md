@@ -15,6 +15,9 @@ A Windhawk mod that draws rounded animated borders around eligible application w
 - Pulsing glow, adjustable border opacity, and a smooth fade-in effect
 - Reversible animation direction, with an option to freeze inactive borders and save GPU usage
 - Per-program exclusion list (for example `notepad.exe`)
+- Borders stay inside the screen when a window touches its edge, and the active border can be kept still for a calmer look
+- Optional rounded (or square) window corners on Windows 11, so no extra mod is needed to round them
+- The auto-hide taskbar appears normally under maximized and almost-maximized windows
 - Supports borderless fullscreen windows; exclusive fullscreen modes may bypass desktop overlays
 
 ## Installation
