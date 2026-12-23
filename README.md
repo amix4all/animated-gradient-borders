@@ -13,6 +13,7 @@ A Windhawk mod that draws rounded animated borders around eligible application w
 - Solid, dashed, dotted, double, offset, or variable-width lines
 - Six ready-made color presets: Sunset, Ocean, Aurora, Neon, Fire, and Candy
 - Pulsing glow, adjustable border opacity, and a smooth fade-in effect
+- Four border animations (rotate, sweep, flow, breathe) and animated dashes (march or pulse) for dashed and dotted lines
 - Reversible animation direction, with an option to freeze inactive borders and save GPU usage
 - Per-program exclusion list (for example `notepad.exe`)
 - Borders stay inside the screen when a window touches its edge, and the active border can be kept still for a calmer look
