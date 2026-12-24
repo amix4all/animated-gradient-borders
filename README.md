@@ -16,6 +16,7 @@ A Windhawk mod that draws rounded animated borders around eligible application w
 - Rounded corners for fullscreen and maximized windows (antialiased corner masks, radius 1 to 45)
 - Festive themes: Christmas lights, snow, New Year sparkles, Halloween, Valentine's hearts, Easter eggs and the four seasons, picked by hand or automatically by date
 - Four border animations (rotate, sweep, flow, breathe) and animated dashes (march or pulse) for dashed and dotted lines
+- Stops animating when Windows animation effects are turned off
 - Reversible animation direction, with an option to freeze inactive borders and save GPU usage
 - Per-program exclusion list (for example `notepad.exe`)
 - Borders stay inside the screen when a window touches its edge, and the active border can be kept still for a calmer look
