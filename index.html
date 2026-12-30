@@ -1,44 +1,108 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bordas Animadas com Gradiente para Janelas</title>
-  <style>
-    :root { color-scheme: dark; font-family: Segoe UI, Arial, sans-serif; }
-    body { margin: 0; background: #090914; color: #f7f7ff; }
-    main { max-width: 860px; margin: auto; padding: 64px 24px; }
-    h1 { color: #ff40bf; font-size: clamp(36px, 7vw, 64px); margin-bottom: 12px; }
-    .subtitle { color: #c8c8dd; font-size: 20px; }
-    .card { background: #151528; border: 1px solid #822dff; border-radius: 16px; padding: 24px; margin: 28px 0; }
-    a { color: #ff40bf; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animated Gradient Window Borders</title>
+<meta name="description" content="A Windhawk mod that draws animated gradient borders around your Windows windows.">
+<meta property="og:title" content="Animated Gradient Window Borders">
+<meta property="og:description" content="Animated gradient borders for your Windows windows, via Windhawk.">
+<meta property="og:image" content="https://amix4all.github.io/animated-gradient-borders/animated-gradient-borders/demo_border.gif">
+<style>
+:root{color-scheme:dark;--bg:#0f1120;--panel:#171a2e;--line:#2b2f4a;--text:#eceefa;--soft:#b4b9d6;--accent:#ff5cc8;font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text)}
+main,header,footer{max-width:1008px;margin:auto;padding:0 24px}
+header{display:flex;justify-content:flex-end;gap:8px;padding-top:20px}
+button{font:inherit;font-size:15px;color:var(--soft);background:none;border:1px solid transparent;border-radius:8px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{color:var(--text);border-color:var(--line);background:var(--panel)}
+h1{font-size:clamp(32px,5.5vw,52px);line-height:1.1;margin:28px 0 12px;text-wrap:balance}
+h2{font-size:26px;line-height:1.25;margin:64px 0 16px}
+h3{font-size:18px;margin:0 0 4px}
+p{margin:0 0 16px;max-width:66ch}
+.lead{font-size:20px;color:var(--soft)}
+a{color:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin:24px 0 32px}
+.main{background:var(--accent);color:#1b0715;font-weight:600;text-decoration:none;padding:11px 20px;border-radius:10px}
+.main:hover{background:#ff7dd4}
+:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.demo{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px 40px}
+.list p{color:var(--soft);margin:0}
+.presets{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;padding:0;margin:28px 0 0;list-style:none}
+.presets i{display:block;height:10px;border-radius:5px;margin-bottom:6px}
+ol{padding-left:22px;margin:0 0 16px}li{margin-bottom:6px}
+.note{color:var(--soft)}
+footer{color:var(--soft);font-size:15px;border-top:1px solid var(--line);margin-top:72px;padding-top:20px;padding-bottom:40px}
+[data-l=pt]{display:none}
+.pt [data-l=pt]{display:revert}.pt [data-l=en]{display:none}
+</style>
 </head>
 <body>
-  <main>
-    <h1>Bordas Animadas com Gradiente</h1>
-    <p class="subtitle">Contornos animados para janelas do Windows via Windhawk</p>
-    <div class="card">
-      <h2>Instalação</h2>
-      <ol>
-        <li>Instale o <a href="https://windhawk.net/">Windhawk</a>.</li>
-        <li>Abra o editor de mods do Windhawk.</li>
-        <li>Use o conteúdo de <code>animated-gradient-borders.cpp</code>.</li>
-        <li>Ative o mod e personalize as configurações.</li>
-      </ol>
-      <p><a href="./animated-gradient-borders/animated-gradient-borders.cpp">Abrir o script do mod</a></p>
-    </div>
-    <div class="card">
-      <h2>Personalização</h2>
-      <p>Escolha cores arco-íris, um gradiente com três cores ou uma cor sólida. Configure bordas para janelas ativas e inativas, espessura, cantos, brilho, alinhamento e estilo das linhas.</p>
-      <p>Novidades: predefinições de cor (Pôr do sol, Oceano, Aurora, Neon, Fogo e Algodão-doce), brilho pulsante, opacidade ajustável, efeito de surgimento gradual, direção da animação invertível e lista de programas excluídos.</p>
-      <p>Janelas sem bordas em tela cheia são compatíveis. Modos de tela cheia exclusivos podem ignorar sobreposições da área de trabalho.</p>
-    </div>
-    <div class="card">
-      <h2>Animated Gradient Window Borders</h2>
-      <p>Animated rounded borders for eligible application windows, with rainbow, custom-gradient, or solid colors and separate active/inactive styles.</p>
-      <p><a href="https://github.com/amix4all/animated-gradient-borders">Código-fonte no GitHub</a></p>
-    </div>
-  </main>
+<header role="group" aria-label="Language / Idioma">
+<button type="button" id="en" lang="en" aria-pressed="true">English</button>
+<button type="button" id="pt" lang="pt-PT" aria-pressed="false">Português</button>
+</header>
+<main>
+<h1>Animated Gradient Window Borders</h1>
+<p class="lead" data-l="en">A Windhawk mod that draws an animated gradient border around your windows, so you always see which one is active.</p>
+<p class="lead" data-l="pt" lang="pt-PT">Um mod do Windhawk que desenha um contorno animado em degradé à volta das janelas, para veres sempre qual está ativa.</p>
+<div class="actions">
+<a class="main" href="https://windhawk.net/mods/animated-gradient-borders"><span data-l="en">Get it on Windhawk</span><span data-l="pt" lang="pt-PT">Obter no Windhawk</span></a>
+<a href="https://github.com/amix4all/animated-gradient-borders"><span data-l="en">Source code on GitHub</span><span data-l="pt" lang="pt-PT">Código-fonte no GitHub</span></a>
+</div>
+<img class="demo" src="./animated-gradient-borders/demo_border.gif" width="960" height="540" alt="Two windows on a dark desktop. A rainbow border follows the active window, then changes to the Aurora colors and to Christmas lights.">
+
+<section data-l="en">
+<h2>What you can change</h2>
+<div class="list">
+<div><h3>Colors</h3><p>Rainbow, six presets, your own three colors or a single one. Active and inactive windows have separate styles and opacity.</p></div>
+<div><h3>Movement</h3><p>Rotate, sweep, flow or breathe, in either direction. You can freeze inactive borders.</p></div>
+<div><h3>Shape</h3><p>Width, offset, corner radius and glow, with solid, dashed, dotted, double or variable-width lines.</p></div>
+<div><h3>Festive themes</h3><p>Christmas lights, snow, New Year sparkles, Halloween, hearts, Easter eggs and the four seasons, by hand or by date.</p></div>
+<div><h3>Tray icon</h3><p>Click it to switch the borders on and off. Right-click it for the settings people change most, such as no border on the current program. From version 2.30.</p></div>
+<div><h3>Games and fullscreen</h3><p>Borders stay inside the screen, and corners can look rounded. Game Mode, off by default, pauses the mod while a fullscreen game or video is active.</p></div>
+</div>
+</section>
+<section data-l="pt" lang="pt-PT">
+<h2>O que podes mudar</h2>
+<div class="list">
+<div><h3>Cores</h3><p>Arco-íris, seis predefinições, três cores à tua escolha ou só uma. As janelas ativas e inativas têm estilo e opacidade próprios.</p></div>
+<div><h3>Movimento</h3><p>Rodar, varrer, fluir ou respirar, nos dois sentidos. Podes parar os contornos das janelas inativas.</p></div>
+<div><h3>Forma</h3><p>Largura, distância, raio dos cantos e brilho, com linha sólida, tracejada, pontilhada, dupla ou de largura variável.</p></div>
+<div><h3>Temas festivos</h3><p>Luzes de Natal, neve, brilhos de Ano Novo, Halloween, corações, ovos de Páscoa e as quatro estações, à mão ou pela data.</p></div>
+<div><h3>Ícone na bandeja</h3><p>Um clique liga e desliga os contornos. O botão direito abre o que mais se muda, como tirar o contorno ao programa atual. A partir da versão 2.30.</p></div>
+<div><h3>Jogos e ecrã inteiro</h3><p>Os contornos ficam dentro do ecrã e os cantos podem parecer arredondados. O Modo jogo, desligado por defeito, pausa o mod enquanto um jogo ou vídeo em ecrã inteiro está ativo.</p></div>
+</div>
+</section>
+<ul class="presets">
+<li><i style="background:linear-gradient(90deg,#ff5f6d,#ffc371,#ff3d81,#8e2de2)"></i><span data-l="en">Sunset</span><span data-l="pt" lang="pt-PT">Pôr do sol</span></li>
+<li><i style="background:linear-gradient(90deg,#00c6ff,#0072ff,#00e5c3,#4a00e0)"></i><span data-l="en">Ocean</span><span data-l="pt" lang="pt-PT">Oceano</span></li>
+<li><i style="background:linear-gradient(90deg,#00ff87,#00d4ff,#7b2ff7,#ff2fb3)"></i><span data-l="en">Aurora</span><span data-l="pt" lang="pt-PT">Aurora</span></li>
+<li><i style="background:linear-gradient(90deg,#ff00ff,#00ffff,#fff200)"></i><span data-l="en">Neon</span><span data-l="pt" lang="pt-PT">Néon</span></li>
+<li><i style="background:linear-gradient(90deg,#ff0000,#ff7a00,#ffd000)"></i><span data-l="en">Fire</span><span data-l="pt" lang="pt-PT">Fogo</span></li>
+<li><i style="background:linear-gradient(90deg,#ff9ad5,#c4a1ff,#8fe3ff,#ffd6a5)"></i><span data-l="en">Candy</span><span data-l="pt" lang="pt-PT">Algodão doce</span></li>
+</ul>
+<section data-l="en">
+<h2>Install</h2>
+<ol><li>Install <a href="https://windhawk.net/">Windhawk</a>.</li><li>In Windhawk, search for “Animated Gradient Window Borders”.</li><li>Install the mod and open its settings.</li></ol>
+<p class="note">The settings are in English, Portuguese (Portugal and Brazil), French, German, Italian and Spanish.</p>
+<h2>Good to know</h2>
+<p>Games in exclusive fullscreen may not show the border. On Task Manager, the Start menu or another system panel behind it can hide part of the border.</p>
+</section>
+<section data-l="pt" lang="pt-PT">
+<h2>Instalar</h2>
+<ol><li>Instala o <a href="https://windhawk.net/">Windhawk</a>.</li><li>No Windhawk, procura “Animated Gradient Window Borders”.</li><li>Instala o mod e abre as definições.</li></ol>
+<p class="note">As definições estão em português (Portugal e Brasil), inglês, francês, alemão, italiano e espanhol.</p>
+<h2>Bom saber</h2>
+<p>Os jogos em ecrã inteiro exclusivo podem não mostrar o contorno. No Gestor de Tarefas, o menu Iniciar ou outro painel do sistema por trás pode tapar parte do contorno.</p>
+</section>
+</main>
+<footer><span data-l="en">Made by</span><span data-l="pt" lang="pt-PT">Feito por</span> <a href="https://github.com/amix4all">AMIX4ALL</a> · <span data-l="en">MIT license</span><span data-l="pt" lang="pt-PT">Licença MIT</span></footer>
+<script>
+const show=l=>{document.documentElement.classList.toggle('pt',l==='pt');document.documentElement.lang=l==='pt'?'pt-PT':'en';for(const b of ['en','pt'])document.getElementById(b).setAttribute('aria-pressed',b===l)};
+for(const b of ['en','pt'])document.getElementById(b).onclick=()=>show(b);
+show((navigator.language||'').toLowerCase().startsWith('pt')?'pt':'en');
+</script>
 </body>
 </html>

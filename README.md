@@ -24,14 +24,17 @@ A Windhawk mod that draws rounded animated borders around eligible application w
 - The auto-hide taskbar appears normally under maximized and almost-maximized windows
 - Optional border on maximized windows, drawn just inside so the screen and taskbar never cut it off
 - The active border stays on the last window while you use the taskbar, Start menu or search
+- Tray icon (from version 2.30): click it to switch the borders on and off, right-click it for the settings people change most, such as the active window only, no border on the current program, colors, speed and width
+- Optional Game Mode that pauses the mod while a fullscreen game or video is active
 - Supports borderless fullscreen windows; exclusive fullscreen modes may bypass desktop overlays
 
 ## Installation
 
 1. Install [Windhawk](https://windhawk.net/).
-2. Open the Windhawk mod editor.
-3. Install the contents of [`animated-gradient-borders.cpp`](./animated-gradient-borders/animated-gradient-borders.cpp).
-4. Enable the mod and adjust its settings.
+2. Open [the mod's page](https://windhawk.net/mods/animated-gradient-borders), or search for "Animated Gradient Window Borders" in Windhawk.
+3. Install the mod and adjust its settings.
+
+The newest version reaches Windhawk after a review. To try it earlier, create a new mod in Windhawk and paste the contents of [`animated-gradient-borders.cpp`](./animated-gradient-borders/animated-gradient-borders.cpp).
 
 ## Languages
 
